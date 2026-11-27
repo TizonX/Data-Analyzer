@@ -1,0 +1,13 @@
+order_id,region,product,units,price
+1001,North,Laptop,3,850.0
+1002,South,Phone,5,499.0
+1003,East,Tablet,2,320.0
+1004,West,Laptop,4,850.0
+1005,North,Phone,6,499.0
+1006,South,Tablet,1,320.0
+1007,East,Laptop,2,850.0
+1008,West,Phone,7,499.0
+1009,North,Tablet,3,320.0
+1010,South,Laptop,4,850.0
+1011,East,Phone,5,499.0
+1012,West,Tablet,2,320.0
