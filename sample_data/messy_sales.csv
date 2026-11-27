@@ -1,0 +1,13 @@
+order_id,customer,region,product,units,price,order_date,paid
+1001,Asha,North,Laptop,3,850.0,2024-01-05,True
+1002,Rahul,South,Phone,5,499.0,2024-01-06,True
+1003,,East,Tablet,2,320.0,2024-01-07,False
+1004,Meera,West,Laptop,,850.0,2024-01-08,True
+1005,Karan,North,Phone,6,,2024-01-09,True
+1002,Rahul,South,Phone,5,499.0,2024-01-06,True
+1006,Priya,,Tablet,1,320.0,2024-01-10,False
+1007,Dev,East,Laptop,2,850.0,,True
+1003,,East,Tablet,2,320.0,2024-01-07,False
+1008,Neha,West,Phone,7,499.0,2024-01-12,True
+1009,Arjun,North,Tablet,3,320.0,2024-01-13,True
+1010,Sara,South,Laptop,4,850.0,2024-01-14,False
